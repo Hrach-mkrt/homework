@@ -1,0 +1,12 @@
+4 7 9
+Optics 1 2
+Standard 2 3 6
+Zoom 4 5 10
+Stabilizer 0 2
+Tripod 3 2 7
+Gimbal 2 4 8
+Sound 1 2
+Mic 1 1 3
+Radio 1 3 6
+Light 0 1
+LED 1 2 5

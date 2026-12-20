@@ -1,0 +1,11 @@
+9 3
+stage stage crowd
+stage 6
+crowd 8
+stage 5
+CUT 0
+stage 2
+light 1
+crowd 2
+stage 2
+banner 3
